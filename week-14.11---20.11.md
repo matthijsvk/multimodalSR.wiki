@@ -1,0 +1,1 @@
+installing caffe, converting Caffe models to lasagne models and using them on testimages
