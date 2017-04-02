@@ -10,4 +10,5 @@
    - need to pad with zeros and add mask somehow? How to train properly?  
 -> see [http://colinraffel.com/talks/hammer2015recurrent.pdf](http://colinraffel.com/talks/hammer2015recurrent.pdf). [CODE](https://github.com/craffel/Lasagne-tutorial/blob/master/examples/recurrent.py)  
 ### Combining Audio and Image  
-- [Multiple inputs to Lasagne](https://groups.google.com/forum/#!topic/lasagne-users/oJ2LxJyFJK0)  
+- [Multiple inputs to Lasagne](https://groups.google.com/forum/#!topic/lasagne-users/oJ2LxJyFJK0)   
+- [Multiple networks combined](https://groups.google.com/forum/#!topic/lasagne-users/P_OakWeHwj0)  
