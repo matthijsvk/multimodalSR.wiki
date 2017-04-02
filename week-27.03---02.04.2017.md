@@ -8,5 +8,6 @@
 - wrong input shape?  not all input files same size (some WAV longer than others) -> when stored in numpy array, data.shape = (4512,) instead of (4512,300,26)  
    - need to add a Sequence_length to each input?  
    - need to pad with zeros and add mask somehow? How to train properly?  
+-> see [http://colinraffel.com/talks/hammer2015recurrent.pdf](http://colinraffel.com/talks/hammer2015recurrent.pdf). [CODE](https://github.com/craffel/Lasagne-tutorial/blob/master/examples/recurrent.py)  
 ### Combining Audio and Image  
 - [Multiple inputs to Lasagne](https://groups.google.com/forum/#!topic/lasagne-users/oJ2LxJyFJK0)  
