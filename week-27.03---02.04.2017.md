@@ -11,6 +11,7 @@
 -> see [http://colinraffel.com/talks/hammer2015recurrent.pdf](http://colinraffel.com/talks/hammer2015recurrent.pdf). [CODE](https://github.com/craffel/Lasagne-tutorial/blob/master/examples/recurrent.py)  
 -> [Lasagne basics](http://colinraffel.com/talks/next2015lasagne.pdf)  
 
+- You can get the output shape of a Lasagne layer by calling `print(l_dense.output_shape)`  
 
 ### Combining Audio and Image  
 - [Multiple inputs to Lasagne](https://groups.google.com/forum/#!topic/lasagne-users/oJ2LxJyFJK0)   
