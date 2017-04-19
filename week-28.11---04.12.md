@@ -1,2 +1,2 @@
-using Dlib: http://www.codesofinterest.com/2016/10/installing-dlib-on-anaconda-python-on.html
-see [TCDTIMITprocessing](https://github.com/matthijsvk/TCDTIMITprocessing) for the whole extraction of all the useful data for TCDTIMIT
+using Dlib: http://www.codesofinterest.com/2016/10/installing-dlib-on-anaconda-python-on.html.  
+See [TCDTIMITprocessing](https://github.com/matthijsvk/TCDTIMITprocessing) for the whole extraction of all the useful data for TCDTIMIT
