@@ -24,3 +24,5 @@ If I have any questions that come up, I'll put those in the [thesis-conversation
 [[week 20.03 - 26.03.2017]]   
 [[week 27.03 - 02.04.2017]]   
 [[week 03.04 - 09.04.2017]]   
+[[April: combinedSR]]
+[[May: analyzing and report]]
