@@ -24,10 +24,12 @@ overfitting: train/val/test set, weight regularization, early stopping
 - lipreading background & research. why is it hard?  
 - different networks, perf vs # params & time  
 - speaker dependence; lipspeaker vs volunteers.  
+- binary Nets
 
 ### Combined 
 1. audio outputs vs lipreading outputs vs combined outputs: 
   - error rates. Maybe evaluate with bad noise as inputs for comparison lipreading improvement?  
   - confusion matrices: audio/lip/combined. Link to visemes  
-  - 
+  - binary Nets, reduced precision inference  
+
 2. CNN-LSTM combo for lipreading.  
