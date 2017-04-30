@@ -1,3 +1,16 @@
+### Set up this repo:  
+- ubuntu 16.01, git, download [TCDTIMITprocessing](www.github.com/matthijsvk/TCDTIMITprocessing).  
+- follow instructions there to download, extract and process TCDTIMIT dataset (download ~450GB, processed version ~ 15GB).  
+- store all the processed data under a 'TCDTIMIT' directory in your home folder (can be a symlink to another HDD or so). See folder structure shown below.  
+- lipreading: faces and mouths are stored in processed/. 
+  - lip only: use fileDirOps in lipreading/ to get the needed files from processed, restructure and rename them. Then run databaseToPkl in lipraeding/ to convert to usable .pkl files that can be used for training.  
+- audio: extractTCDTIMITaudio.py and/or get TIMIT dataset.    Then datasetToPkl from audioSR/  
+- combinedSR: fileDirOps from combinedSR/ to get the images (will be stored in database/). audio from extractTCDTIMITaudio.py. Copy the audio to where the images are stored (merge the folders so the .wav and .phn files are in the same dir as all the gray_120x120_mouth images, stored in a dir per video).   
+Folder structure should then be:  
+`/home/user/TCDTIMIT / combinedSR / TCDTIMIT / lipspeakers / Lipspkr1 / sa1 / sa1_16_sil.jpg` etc  
+(combinedSR or audioSR or lipreading)  
+
+
 ### Installatie Theano/Lasagne op remote GPU server:
 
 Wat ik heb gedaan:
